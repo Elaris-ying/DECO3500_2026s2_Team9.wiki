@@ -1,7 +1,5 @@
 # Project Overview
 
-[[Week 9 Stand-up]]
-
 **Gallery Echoes** explores how social and mobile technology can support richer visitor experiences in art galleries without distracting visitors from artworks or forcing direct social interaction.
 
 Our research found that gallery experiences are shaped not only by artworks themselves, but also by other visitors, movement through the gallery space, personal interpretation, social interaction, and individual exploration preferences.
