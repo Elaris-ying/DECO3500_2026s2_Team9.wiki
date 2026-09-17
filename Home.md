@@ -5,7 +5,7 @@ This wiki documents our design process, stand-up records, prototype development,
 
 ## Project Pages
 
-- [[Week 9 Stand-up]](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/Week-9-Stand%E2%80%90up)
+- [Week 9 Stand-up](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/Week-9-Stand%E2%80%90up)
 - [[Design Process Overview]]
 - [[Ethical Considerations]]
 - [[Internal Stand-up Records]]
