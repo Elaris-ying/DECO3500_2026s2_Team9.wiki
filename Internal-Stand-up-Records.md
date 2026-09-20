@@ -47,6 +47,39 @@ Mingjie Xi prepared the Cultural Probe questions and activities.
 - **Fufu:** Prepare the proposed survey questions.
 
 ---
+## 18 August 2026 — Additional Research & Presentation Planning
+
+### Meeting Focus
+
+The team discussed additional research activities and began planning the upcoming group presentation.
+
+### Key Discussions & Decisions
+
+#### Additional Interview Research
+
+The team decided to collect more interview data to strengthen the existing research.
+
+- Each team member will conduct **three interviews** during the weekend.
+- Interview recordings or notes will be converted into written transcripts.
+- All interview transcripts will be uploaded to **GitHub** for later analysis.
+
+#### Presentation Preparation
+
+The team began planning the structure and task allocation for the upcoming presentation.
+
+- The overall presentation structure was roughly confirmed.
+- Each team member will prepare one section of the presentation.
+- Each member will present their own assigned section.
+- The team tentatively planned to meet during the weekend to work on and review the presentation together.
+
+### Action Items
+
+- **All Team Members:** Conduct three interviews during the weekend.
+- **All Team Members:** Convert interview data into written transcripts and upload them to GitHub.
+- **All Team Members:** Prepare their assigned presentation content and speaking section.
+- **Team:** Meet during the weekend to combine and review the presentation.
+
+---
 
 ## 22 August 2026 — Research Analysis & Presentation Development
 
