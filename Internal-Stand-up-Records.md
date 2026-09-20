@@ -119,3 +119,151 @@ The team completed the formal group agreement, and all team members signed it el
 - **Yifan:** Manage the visual design and consistency of the presentation.
 - **Tracy and Yifan:** Apply the selected presentation template.
 - **All Team Members:** Complete their assigned slides and prepare their speaking sections.
+
+---
+
+## 10 September 2026 — Prototype 1 Testing Preparation
+
+### Meeting Focus
+
+The team prepared for the first round of Prototype 1 user testing, continued developing the Figma and wearable prototypes, and reviewed whether the current design remained aligned with the research findings.
+
+### Key Discussions & Decisions
+
+#### Prototype 1 User Testing
+
+The team decided to conduct the first round of user testing using the current Figma prototype.
+
+- **Fufu** completed the user testing plan to keep the testing process consistent across participants.
+- **Tracy** designed the interview questions for the follow-up interviews.
+- Each team member will recruit participants and conduct prototype testing during the weekend.
+- Each test will include a follow-up interview.
+- Interview responses will be converted into written transcripts and uploaded to GitHub for analysis.
+
+#### Prototype Development
+
+The team continued developing both the digital and physical interaction concepts.
+
+- **Tracy** will continue refining the Figma prototype, including the interaction flow, functions, and visual presentation.
+- **Yifan** completed the first visual concept for the wearable wristband.
+- The wearable concept will continue to be explored alongside the digital prototype.
+
+#### Research and Design Alignment
+
+The team reviewed whether the current Figma design and proposed functions remained supported by the earlier research findings.
+
+- **Yifan** compared the current Figma design with the research outcomes.
+- The team identified the need to prevent new functions and visual ideas from moving away from the original research findings.
+- Yifan will visualise the relationship between the research findings and the current design to make this connection clearer.
+
+### Action Items
+
+- **Fufu:** Finalise the Prototype 1 user testing plan.
+- **Tracy:** Finalise the interview questions and continue refining the Figma prototype.
+- **Yifan:** Develop the wristband visual concept and visualise the relationship between research findings and the current design.
+- **All Team Members:** Recruit participants, conduct Figma prototype testing and interviews, convert the responses into text, and upload the transcripts to GitHub.
+
+---
+
+## 16 September 2026 — Prototype Evaluation & Design Iteration
+
+### Meeting Focus
+
+The team reviewed the first-stage design process, analysed the results from Prototype 1 testing, and discussed the next design iteration for both the Figma prototype and wearable concepts.
+
+### Key Discussions & Decisions
+
+#### First-Stage Process Review
+
+The team reviewed the complete first-stage research, analysis, and design process to identify missing or unclear connections.
+
+- **Fufu** organised and linked the first-stage research, analysis, and design outcomes in Miro.
+- The Miro board will be used to make the relationship between research findings, analysis, and design decisions easier to understand and trace.
+
+#### Prototype 1 Evaluation
+
+The team reviewed the feedback collected from Prototype 1 user testing.
+
+- **Elaris** coded and grouped the interview feedback to identify key issues and possible design changes.
+- The findings were discussed by the team.
+- The team agreed to use the evaluation findings as the basis for the next design iteration.
+- The existing prototype will be simplified and modified based on the issues identified through the evaluation.
+
+#### Figma Design Iteration
+
+Based on the evaluation findings, the team began updating the Figma prototype.
+
+- **Tracy and Yifan** worked on new functions, interaction simplification, and visual changes.
+- The team conducted additional internal testing while updating the prototype.
+- New usability and interaction issues found during internal testing will be addressed in later iterations.
+
+#### Wearable Concepts
+
+The team discussed possible directions for the wearable interaction.
+
+- Three possible wearable concepts were developed through group discussion.
+- **Fufu** created storyboards for the three concepts.
+- The concepts will be presented to the tutor before the team confirms the final wearable direction.
+
+### Action Items
+
+- **Fufu:** Complete the storyboards for the three wearable concepts and prepare them for tutor feedback.
+- **Elaris:** Organise the Prototype 1 evaluation analysis and design change directions.
+- **Tracy and Yifan:** Continue refining the Figma prototype based on the evaluation findings.
+- **Team:** Continue internal testing and identify remaining interaction issues.
+
+---
+
+## 17 September 2026 — Prototype Development & Task Allocation
+
+### Meeting Focus
+
+The team reviewed the current project progress, confirmed responsibilities for the next development stage, and explored new possibilities for the physical prototype.
+
+### Key Discussions & Decisions
+
+#### Project Documentation
+
+The team discussed how to organise the project process and documentation more clearly.
+
+- **Fufu** will build the overall GitHub Wiki structure and organise the existing project information.
+- The Wiki will be used to present the research, design process, prototype development, and evaluation.
+
+#### Figma and App Development
+
+The team confirmed the transition from Figma design to app development.
+
+- **Tracy** will continue refining the Figma prototype.
+- **Elaris** will assist Tracy with Figma design and production when needed.
+- **Mingjie Xi** will begin programming after the Figma prototype and main interaction flow are completed.
+
+#### Wearable Device Development
+
+The team continued developing the wearable concepts.
+
+- **Yifan** will create the visual design and presentation layout for the wearable device concepts.
+
+#### Physical Prototype Material Exploration
+
+The team explored a range of small materials available in Tom’s studio.
+
+- The materials introduced new possibilities for the physical form, structure, and interaction of the prototype.
+- The team will consider these materials when developing the physical prototype and explore how they could support the wearable interaction.
+
+#### Project Management
+
+The team discussed the need to maintain clearer records of project decisions and responsibilities.
+
+- **Elaris** will organise the meeting records and plan upcoming task allocation.
+- Team members will continue supporting each other when additional help is needed.
+
+### Action Items
+
+- **Fufu:** Build the GitHub Wiki structure and organise the project documentation.
+- **Tracy:** Continue refining the Figma prototype.
+- **Mingjie Xi:** Begin programming after the Figma design and interaction flow are completed.
+- **Yifan:** Complete the wearable device visual design and presentation layout.
+- **Elaris:** Organise meeting records, plan upcoming task allocation, and assist with Figma when needed.
+- **Team:** Explore how the materials found in Tom’s studio could be used in the physical prototype.
+
+
