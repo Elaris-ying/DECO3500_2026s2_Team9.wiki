@@ -266,4 +266,117 @@ The team discussed the need to maintain clearer records of project decisions and
 - **Elaris:** Organise meeting records, plan upcoming task allocation, and assist with Figma when needed.
 - **Team:** Explore how the materials found in Tom’s studio could be used in the physical prototype.
 
+## 22 September 2026 — Progress Review & Pre-Break Wrap-Up
 
+### Meeting Focus
+
+The team reviewed the progress made since the previous meeting, confirmed the completion of key prototype tasks, and wrapped up the current development stage before the one-week semester break.
+
+No new major tasks were assigned during this meeting.
+
+### Key Discussions & Decisions
+
+#### Coding Progress
+
+The team reviewed the first stage of prototype implementation.
+
+- **Mingjie Xi** completed the first round of coding work based on the current prototype design and interaction flow.
+- This marked the completion of the initial programming stage before the semester break.
+
+#### Figma Prototype Progress
+
+The team also reviewed the updated Figma prototype after the first iteration.
+
+- **Tracy** had largely completed the revised Figma design.
+- The updated prototype reflected the changes made after the first round of iteration.
+- Only minor refinement and adjustment remained before further development.
+
+#### Progress Review
+
+The meeting mainly focused on summarising the work completed during the current development stage.
+
+- The team confirmed that the main tasks assigned in the previous meeting had progressed as planned.
+- The current Figma design and first round of coding provided a stable basis for the next stage of prototype development.
+
+#### Semester Break
+
+As the team was about to begin a one-week semester break, no new major development tasks were introduced.
+
+- The team agreed to pause major task allocation during the break.
+- Further development and new task planning would resume after the break.
+
+### Action Items
+
+- **Mingjie Xi:** No new task assigned; first-round coding completed.
+- **Tracy:** Complete any minor refinement needed for the revised Figma prototype.
+- **Team:** Pause major development work during the one-week semester break and resume project planning after the break.
+
+## 8 October 2026 — Physical Prototype Development & Testing Preparation
+
+### Meeting Focus
+
+The team reviewed the current design process, prepared for physical prototype development, and began assembling the first version of the physical interaction device using materials provided through Tom’s studio.
+
+The meeting also focused on testing possible technical approaches for connecting and controlling the lighting components.
+
+### Key Discussions & Decisions
+
+#### Design Process Documentation
+
+The team reviewed the current project development process and documentation.
+
+- **Elaris** completed the Design Process Overview.
+- The overview summarised the project development from research and concept development through prototype iteration and evaluation.
+- This documentation will support the final presentation of the project process and design rationale.
+
+#### Physical Prototype Materials
+
+The team received physical prototyping materials supported by Tom’s studio.
+
+- The available materials allowed the team to move from conceptual wearable ideas toward a functional physical prototype.
+- The team decided to meet in the studio on 8 October to begin assembling the device and testing the technical setup.
+
+#### Physical Prototype Assembly
+
+During the studio session, the team explored several approaches for building and controlling the physical device.
+
+- The team attempted to connect and control an external LED strip.
+- Multiple wiring and control methods were tested.
+- However, the LED strip could not be reliably connected and controlled during the session.
+- The team therefore decided that the technical approach would need to be reconsidered rather than spending further time on the unsuccessful LED-strip setup.
+
+### Follow-up Development — 10 October
+
+After reviewing the problems encountered during the studio session, the team changed the implementation approach.
+
+- Instead of continuing with the external LED strip, the team decided to use the light built into the microcontroller.
+- The microcontroller light was successfully controlled.
+- The team also successfully established a Wi-Fi connection between the phone interface and the microcontroller.
+- This allowed the selected colour on the phone to control the physical light in real time.
+- With this change, the physical prototype reached its first functional implementation stage.
+
+#### Physical Prototype Evaluation Preparation
+
+The team also prepared for the first round of physical prototype evaluation.
+
+- **Yifan Song** designed the interview questions for testing the physical prototype.
+- **Yuanhui Wang** and **Yifan Song** will conduct the interviews before the following Tuesday.
+- The interviews will focus on the usability, physical interaction, visual feedback, comfort, and overall experience of the prototype.
+
+#### Evaluation and Iteration Plan
+
+The team agreed on the next evaluation workflow.
+
+- After the interviews are completed, other team members will assist with analysing the collected feedback.
+- The analysis will be used to identify key findings and design issues.
+- These findings will inform the next iteration of the physical prototype.
+- The team plans to conduct the next physical prototype iteration during the following week.
+
+### Action Items
+
+- **Elaris:** Maintain and refine the Design Process Overview and support documentation of the physical prototype development.
+- **Yifan Song:** Finalise the physical prototype testing questions and participate in the interviews.
+- **Yuanhui Wang:** Conduct physical prototype interviews with Yifan Song before the following Tuesday.
+- **Team:** Analyse the interview results after data collection is completed.
+- **Team:** Use the evaluation findings to guide the next physical prototype iteration.
+- **Team:** Continue improving the physical device during the following week.
