@@ -51,7 +51,7 @@ We used three research methods to understand gallery experiences from different 
 
 These methods helped us understand both general patterns and individual experiences.
 
-[[View Research Methods](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/ResearchMethod.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/ResearchMethod.md)
+[View Research Methods](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/ResearchMethod.md)
 
 ### 3.2 Data Analysis and Synthesis
 
@@ -68,9 +68,9 @@ Our analysis included:
 
 This helped us connect our design decisions to research rather than relying only on personal assumptions.
 
-[[View Interview Analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Interview_Analysis.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Interview_Analysis.md)
+[View Interview Analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Interview_Analysis.md)
 
-[[View Cross-Source Synthesis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Triangulation_Cross_Source_Synthesis.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Triangulation_Cross_Source_Synthesis.md)
+[View Cross-Source Synthesis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Triangulation_Cross_Source_Synthesis.md)
 
 ### 3.3 Key Research Insights
 
@@ -84,7 +84,7 @@ Our research highlighted several important needs:
 
 These findings guided our design direction towards optional, lightweight, and visitor-controlled interaction.
 
-[[View Insights and Design Opportunities](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Insights_Opportunities.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Insights_Opportunities.md)
+[View Insights and Design Opportunities](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Insights_Opportunities.md)
 
 ### 3.4 Concept Development
 
@@ -110,7 +110,7 @@ This design allows personal experiences to become shared content without requiri
 
 Additional features, such as a Gallery Map, support independent exploration and navigation.
 
-[[View Concept Development](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Concept_Development.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Concept_Development.md)
+[View Concept Development](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Concept_Development.md)
 
 ### 3.5 Feature Requirements
 
@@ -120,7 +120,7 @@ Some features were selected for the prototype, while others were not implemented
 
 For example, personalised route recommendations and extensive artwork information were considered but not included in the current prototype scope.
 
-[[View Feature Requirements](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Feature_Requirements.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Feature_Requirements.md)
+[View Feature Requirements](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_1/Feature_Requirements.md)
 
 ---
 
@@ -139,7 +139,7 @@ For example, research supports lightweight interaction and reduced screen distra
 
 This distinction helped us avoid treating every design idea as a proven user requirement.
 
-[[View Design Process and Conclusions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_2/Gallery_Echoes_Design_Process.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_2/Gallery_Echoes_Design_Process.md)
+[View Design Process and Conclusions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_2/Gallery_Echoes_Design_Process.md)
 
 ### 4.2 Interaction Design Exploration
 
@@ -151,7 +151,7 @@ One proposed wearable direction uses subtle cues and temporary palm-based intera
 
 These approaches were explored to understand how digital interaction could remain lightweight and return visitors' attention to physical artworks.
 
-[[View Immersive Interaction Analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_2/Gallery%20Echoes%20Immersive%20Analysis.md)](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_2/Gallery%20Echoes%20Immersive%20Analysis.md)
+[View Immersive Interaction Analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Process_2/Gallery%20Echoes%20Immersive%20Analysis.md)
 
 ### 4.3 Prototyping and Iteration
 
