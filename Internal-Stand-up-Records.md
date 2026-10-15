@@ -380,3 +380,56 @@ The team agreed on the next evaluation workflow.
 - **Team:** Analyse the interview results after data collection is completed.
 - **Team:** Use the evaluation findings to guide the next physical prototype iteration.
 - **Team:** Continue improving the physical device during the following week.
+
+## 15 October 2026 — Poster Redesign & Physical Prototype Iteration
+
+### Meeting Focus
+
+The team reviewed recent progress on the poster, GitHub documentation, and physical prototype development.
+
+Following tutor feedback on the current poster direction, the team decided to redesign the poster and reorganise the remaining tasks for the next stage.
+
+### Key Discussions & Decisions
+
+#### Progress Since 13 October
+
+The team reviewed the work completed earlier in the week.
+
+- **Fufu** completed the initial poster planning and produced an early visual layout and design concept.
+- **Yifan Song** completed the latest code changes for the physical prototype.
+- These tasks provided the basis for the next round of development and evaluation.
+
+#### Poster Redesign
+
+The initial poster direction was reviewed by the tutor and was not accepted in its current form.
+
+- The team decided to redesign the poster with a clearer visual hierarchy and reduced text density.
+- **Fufu** will prepare a new poster draft and reorganise the overall layout.
+- The revised poster will place greater emphasis on the design process, major iterations, and final prototype outcomes.
+- **Fufu** and **Elaris** will work together on the written content and supporting documentation in GitHub.
+- **Elaris** will also join the poster production process after the initial poster structure and layout are established.
+
+#### Physical Prototype Iteration
+
+The team will complete the first iteration of the physical prototype today.
+
+- **Yifan Song** and **Tracy** will work together on the physical prototype iteration.
+- The iteration will respond to issues identified during the previous implementation and evaluation stage.
+- The team will continue refining the physical interaction and prototype presentation based on the updated design direction.
+
+#### Meeting Records & Project Documentation
+
+The team also discussed the importance of keeping the project process clearly documented.
+
+- **Elaris** will organise and update the team meeting records.
+- The meeting records will document major decisions, task allocation, development progress, and iteration history.
+- This documentation will support the final GitHub Wiki and project presentation.
+
+### Action Items
+
+- **Fufu:** Produce a new poster draft and plan the revised poster layout.
+- **Fufu & Elaris:** Review and refine the written project content in GitHub.
+- **Yifan Song & Tracy:** Complete the first physical prototype iteration.
+- **Elaris:** Organise and update the team meeting records.
+- **Elaris:** Participate in poster production after the initial poster structure is completed.
+- **Team:** Continue refining the poster and physical prototype based on tutor feedback and recent evaluation findings.
