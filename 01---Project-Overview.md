@@ -1,14 +1,12 @@
 # Project Overview
 
-**Gallery Echoes** explores how social and mobile technology can support richer visitor experiences in art galleries without distracting visitors from artworks or forcing direct social interaction.
+**Gallery Echoes** explores how interactive technology can support low-pressure social connection in art galleries while keeping visitors' attention on physical artworks.
 
-Our research found that gallery experiences are shaped not only by artworks themselves, but also by other visitors, movement through the gallery space, personal interpretation, social interaction, and individual exploration preferences.
+Our research found that visitors are interested in other people's interpretations, but still want control over their own pace, attention, and level of participation.
 
-Visitors showed interest in seeing how other people respond to artworks, while still wanting to maintain control over their own pace, attention, and level of interaction.
+Gallery Echoes therefore creates a lightweight social layer where visitors can express personal responses, encounter anonymous perspectives from others, and preserve meaningful moments from their visit.
 
-Based on these findings, Gallery Echoes focuses on creating a lightweight and optional social layer within the gallery experience. Visitors can leave personal responses connected to artworks and encounter anonymous traces left by other visitors.
-
-These interactions are designed to be:
+The experience is designed to be:
 
 - **Optional** — visitors choose when and whether to participate.
 - **Anonymous** — interaction does not depend on profiles or direct identification.
@@ -17,4 +15,4 @@ These interactions are designed to be:
 
 ## Design Opportunity
 
-> **How might social and mobile technology allow gallery visitors to share and encounter other people's experiences while preserving personal autonomy and attention to the physical gallery environment?**
+> **How might interactive technology help gallery visitors share and encounter different perspectives while preserving personal autonomy and attention to physical artworks?**
