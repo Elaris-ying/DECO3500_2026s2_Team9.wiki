@@ -11,3 +11,4 @@ This page summarises contributions documented in the team charter and stand-up r
 | **Chunyi Zhang (Tracy)** | Research, Figma interaction design and visual refinement; app evaluation preparation; physical-prototype iteration and poster work. |
 
 For dated assignments and decisions, see [[Internal Stand-up Records]]. The [team charter](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/README.md) records the original team roles.
+

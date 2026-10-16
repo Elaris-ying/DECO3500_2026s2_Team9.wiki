@@ -7,18 +7,18 @@ This Wiki is a project narrative and evidence map. Detailed research and analysi
 ## Project narrative
 
 1. [[01 - Project Overview]]
-2. [[Design Process Overview]]
-3. [[02 - Research Approach]]
-4. [[03 - Key Research Findings]]
-5. [[04 - Experience Requirements]]
-6. [[05 - Concept Development]]
-7. [[06 - Early Prototype]]
-8. [[07 - Prototype Evaluation]]
-9. [[08 - Evaluation Findings]]
-10. [[09 - Design Changes]]
-11. [[10 - Functional and Physical Prototype Progress]]
-12. [[11 - Challenges and Limitations]]
-13. [[12 - Next Steps]]
+2. [[02 - Design Process Overview]]
+3. [[03 - Research Approach]]
+4. [[04 - Key Research Findings]]
+5. [[05 - Experience Requirements]]
+6. [[06 - Concept Development]]
+7. [[07 - Early Prototype]]
+8. [[08 - Prototype Evaluation]]
+9. [[09 - Evaluation Findings]]
+10. [[10 - Design Changes]]
+11. [[11 - Functional and Physical Prototype Progress]]
+12. [[12 - Challenges and Limitations]]
+13. [[13 - Next Steps]]
 
 ## Project records
 
@@ -32,3 +32,4 @@ This Wiki is a project narrative and evidence map. Detailed research and analysi
 - [Research and analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/analysis)
 - [Early research](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Early%20Research)
 - [Frontend prototype](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Prototype_functional)
+

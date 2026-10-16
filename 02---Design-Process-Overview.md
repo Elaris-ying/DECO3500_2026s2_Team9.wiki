@@ -1,4 +1,4 @@
-# Design Process Overview
+# 02 - Design Process Overview
 
 Gallery Echoes developed through research, concept exploration, digital prototyping, evaluation and physical prototyping. Findings informed design choices, while prototype feedback exposed further questions.
 
@@ -48,7 +48,7 @@ The seven interview records are present, but the dedicated analysis file is empt
 
 ## Current direction
 
-The project connects a mobile interface, shared colour responses and physical light feedback. The repository supports a React/Vite frontend demonstration; it does not contain physical-device source code. Some interactions are simulated and visuals use prepared assets. See [[10 - Functional and Physical Prototype Progress]].
+The project connects a mobile interface, shared colour responses and physical light feedback. The repository supports a React/Vite frontend demonstration; it does not contain physical-device source code. Some interactions are simulated and visuals use prepared assets. See [[11 - Functional and Physical Prototype Progress]].
 
 ## Evidence map
 
@@ -57,3 +57,4 @@ The project connects a mobile interface, shared colour responses and physical li
 - [Cross-source synthesis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Triangulation_Cross_Source_Synthesis.md)
 - [Feature requirements](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Early%20Research/Feature_Requirements.md)
 - [App evaluation grouping](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20App%20User%20Testing/Interview_Analysis/Interview_Grouping.md)
+

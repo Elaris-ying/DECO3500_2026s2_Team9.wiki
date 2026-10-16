@@ -1,4 +1,4 @@
-# 03 - Key Research Findings
+# 04 - Key Research Findings
 
 By synthesising the literature research, participatory probe, and interviews, we identified several recurring needs and tensions that shaped the direction of Gallery Echoes.
 
@@ -37,3 +37,4 @@ Digital guidance should support orientation rather than force a fixed route.
 Visitors showed interest in saving favourite artworks and personally meaningful content.
 
 This suggests an opportunity to support later reflection by allowing visitors to preserve selected artworks, responses, or visitor-created traces.
+

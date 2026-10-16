@@ -1,4 +1,4 @@
-# 12 - Next Steps
+# 13 - Next Steps
 
 The next iteration should connect the app and physical interaction more clearly, respond to evaluation feedback and make the technical scope easier to verify.
 
@@ -23,3 +23,4 @@ Document which frontend actions are simulated, which data persists, and what rea
 Remove committed dependency folders from version control, add an appropriate ignore file, replace local paths in the prototype README, identify or remove duplicate archives, and provide a concise project entry page at the repository root.
 
 Test the next iteration formatively before making claims about comfort, access, distraction or use in a gallery.
+

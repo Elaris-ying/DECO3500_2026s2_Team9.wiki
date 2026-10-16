@@ -19,23 +19,24 @@ By Week 9, our team has:
 
 ### Research and Design Direction
 - [[01 - Project Overview]]
-- [[02 - Research Approach]]
-- [[03 - Key Research Findings]]
-- [[04 - Experience Requirements]]
+- [[03 - Research Approach]]
+- [[04 - Key Research Findings]]
+- [[05 - Experience Requirements]]
 
 ### Concept and Prototype
-- [[05 - Concept Development]]
-- [[06 - Early Prototype]]
+- [[06 - Concept Development]]
+- [[07 - Early Prototype]]
 
 ### Evaluation and Iteration
-- [[07 - Prototype Evaluation]]
-- [[08 - Evaluation Findings]]
-- [[09 - Design Changes]]
+- [[08 - Prototype Evaluation]]
+- [[09 - Evaluation Findings]]
+- [[10 - Design Changes]]
 
 ### Current Development
-- [[10 - Functional and Physical Prototype Progress]]
-- [[11 - Challenges and Limitations]]
-- [[12 - Next Steps]]
+- [[11 - Functional and Physical Prototype Progress]]
+- [[12 - Challenges and Limitations]]
+- [[13 - Next Steps]]
 
 ### Team
 - [[Team Contributions]]
+

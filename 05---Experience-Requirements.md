@@ -1,4 +1,4 @@
-# 04 - Experience Requirements
+# 05 - Experience Requirements
 
 Based on the research findings, we defined the following experience requirements to guide the development of Gallery Echoes.
 
@@ -36,3 +36,4 @@ Visitors should be able to preserve selected artworks, personal responses, or vi
 | Technology should not dominate the visit | ER4 — Lightweight and contextual mobile interaction |
 | Visitors value spatial support and autonomy | ER5 — Preserve visitor control |
 | Meaningful experiences can continue after the visit | ER6 — Support later reflection |
+

@@ -1,4 +1,4 @@
-# 08 - Evaluation Findings
+# 09 - Evaluation Findings
 
 The app and wearable evaluations support the concept's potential for low-pressure reflection, while showing that visitors need clear explanations, control and brief interactions. Responses differed, so these are themes rather than universal preferences.
 
@@ -33,3 +33,4 @@ Clarify the input-to-output relationship, make prompts optional and controllable
 
 - [App evaluation grouping](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20App%20User%20Testing/Interview_Analysis/Interview_Grouping.md)
 - [Wearable records folder](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Evaluation/Interview%20for%20Wearable%20User%20Testing/Transcript)
+

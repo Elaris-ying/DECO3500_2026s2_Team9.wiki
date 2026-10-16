@@ -1,4 +1,4 @@
-# 11 - Challenges and Limitations
+# 12 - Challenges and Limitations
 
 The project has progressed beyond the early Figma concept into a React/Vite frontend and a physical colour-feedback prototype reported in team records. Important implementation, evaluation and repository limits remain.
 
@@ -26,4 +26,5 @@ These issues affect portability and evidence quality.
 
 Raw participant records are in a public repository. Consent scope and anonymisation should be reviewed before further sharing. See [[Ethical Considerations]].
 
-See [[Design Process Overview]] and [[10 - Functional and Physical Prototype Progress]] for linked evidence.
+See [[02 - Design Process Overview]] and [[11 - Functional and Physical Prototype Progress]] for linked evidence.
+

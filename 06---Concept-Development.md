@@ -1,4 +1,4 @@
-# 05 - Concept Development
+# 06 - Concept Development
 
 Gallery Echoes began as a concept for a lightweight social layer in a gallery. Visitors could respond to an artwork and encounter traces of other visitors' perspectives without needing to communicate directly.
 
@@ -16,10 +16,11 @@ The app-prototype evaluation supported keeping personal responses and shared per
 
 ## Current implementation distinction
 
-The current React/Vite frontend uses prepared image assets and simulations for several interactions. It does not generate abstract visuals with a live AI service. The early visual-generation idea belongs to concept exploration; see [[10 - Functional and Physical Prototype Progress]].
+The current React/Vite frontend uses prepared image assets and simulations for several interactions. It does not generate abstract visuals with a live AI service. The early visual-generation idea belongs to concept exploration; see [[11 - Functional and Physical Prototype Progress]].
 
 ## Evidence
 
 - [Concept development source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Early%20Research/Concept_Development.md)
 - [Evaluation analysis and design changes](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Evaluation/Interview%20for%20App%20User%20Testing/Interview_Analysis)
 - [Functional frontend](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Prototype_functional)
+

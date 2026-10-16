@@ -1,4 +1,4 @@
-# 09 - Design Changes
+# 10 - Design Changes
 
 The first app evaluation led the team to retain personal responses and social discovery while simplifying the experience. The later wearable evaluation adds questions about comfort, controls and light feedback.
 
@@ -17,4 +17,5 @@ The app analysis proposed representing colour and intensity in a collective artw
 
 The seven wearable interview records raise questions about smaller or alternative device forms, softer light, optional vibration, a clear light-off control, obvious skip actions and clearer explanations of how colour becomes an Echo. These are directions for another iteration; the records do not establish that the changes have been implemented.
 
-See [[08 - Evaluation Findings]] and [[12 - Next Steps]] for the evidence and planned follow-up.
+See [[09 - Evaluation Findings]] and [[13 - Next Steps]] for the evidence and planned follow-up.
+

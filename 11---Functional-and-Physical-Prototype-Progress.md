@@ -1,4 +1,4 @@
-# 10 - Functional and Physical Prototype Progress
+# 11 - Functional and Physical Prototype Progress
 
 Gallery Echoes has a React/Vite frontend prototype and a physical colour-feedback prototype reported in team records. Their implementation boundaries differ; the repository does not contain firmware for the physical device.
 
@@ -18,4 +18,5 @@ Physical-device source code is absent, so the hardware implementation cannot be 
 - [Frontend source and assets](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Prototype_functional)
 - [Frontend usage and limitations](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype_functional/README.md)
 - [Meeting records](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/Internal-Stand-up-Records)
-- [Wearable findings](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/08---Evaluation-Findings)
+- [Wearable findings](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/09---Evaluation-Findings)
+

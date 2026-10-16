@@ -1,4 +1,4 @@
-# 07 - Prototype Evaluation
+# 08 - Prototype Evaluation
 
 Gallery Echoes was evaluated in two formative stages: an app-prototype evaluation and a later wearable/physical-prototype evaluation. Both were intended to guide iteration, not make claims about all gallery visitors.
 
@@ -19,7 +19,7 @@ The evaluation explored concept understanding, next steps, the collective visual
 
 Seven interview records document reactions to the wearable/physical interaction. Topics included first impressions, comfort, palm interaction, attention to the artwork, colour and Echo interpretation, vibration, choice and willingness to use the device.
 
-The repository contains the records, but its dedicated wearable analysis file is empty. The summary in [[08 - Evaluation Findings]] is therefore a qualitative synthesis, not a completed formal coding analysis.
+The repository contains the records, but its dedicated wearable analysis file is empty. The summary in [[09 - Evaluation Findings]] is therefore a qualitative synthesis, not a completed formal coding analysis.
 
 ## Limits
 
@@ -28,3 +28,4 @@ These small formative samples provide design feedback, not statistically general
 - [App interview grouping](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20App%20User%20Testing/Interview_Analysis/Interview_Grouping.md)
 - [App interview analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20App%20User%20Testing/Interview_Analysis/Interview_Analysis.md)
 - [Wearable evaluation question guide](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20Wearable%20User%20Testing/Gallery_Echoes_Wearable_User_Testing_Questions.md)
+

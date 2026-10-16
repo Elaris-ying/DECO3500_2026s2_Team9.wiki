@@ -16,3 +16,4 @@ The experience is designed to be:
 ## Design Opportunity
 
 > **How might interactive technology help gallery visitors share and encounter different perspectives while preserving personal autonomy and attention to physical artworks?**
+

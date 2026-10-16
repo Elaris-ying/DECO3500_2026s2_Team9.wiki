@@ -1,4 +1,4 @@
-# 06 - Early Prototype
+# 07 - Early Prototype
 
 The first Gallery Echoes prototype was an interactive Figma design used to communicate and evaluate the concept before functional implementation. It explored onboarding, personal/team modes, artwork-linked interaction and a shared visitor experience.
 
@@ -10,6 +10,7 @@ The repository preserves one image showing three early onboarding screens. It is
 
 *Figure 1. Archived screenshot of the early Figma prototype.*
 
-The prototype helped the team discuss concept understanding, interaction flow, social features and the collective visual. Findings and later changes are summarised in [[07 - Prototype Evaluation]], [[08 - Evaluation Findings]] and [[09 - Design Changes]].
+The prototype helped the team discuss concept understanding, interaction flow, social features and the collective visual. Findings and later changes are summarised in [[08 - Prototype Evaluation]], [[09 - Evaluation Findings]] and [[10 - Design Changes]].
 
-See [[10 - Functional and Physical Prototype Progress]] for the later implementation scope.
+See [[11 - Functional and Physical Prototype Progress]] for the later implementation scope.
+
