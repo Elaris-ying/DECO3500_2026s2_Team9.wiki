@@ -4,7 +4,7 @@ Gallery Echoes developed through research, concept exploration, digital prototyp
 
 ## Process 1 - Research to initial concept
 
-Literature review, gallery probe and interviews  
+Literature review, In-situ Participatory Probe and interviews
 ↓  
 Analysis and cross-source synthesis  
 ↓  

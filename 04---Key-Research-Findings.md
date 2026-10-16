@@ -1,6 +1,6 @@
 # 04 - Key Research Findings
 
-By synthesising the literature research, participatory probe, and interviews, we identified several recurring needs and tensions that shaped the direction of Gallery Echoes.
+By synthesising the literature research, In-situ Participatory Probe, and interviews, we identified several recurring needs and tensions that shaped the direction of Gallery Echoes.
 
 ## Finding 1 — Visitors want social connection without losing control
 

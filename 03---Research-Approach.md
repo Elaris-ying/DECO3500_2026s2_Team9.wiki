@@ -13,7 +13,7 @@ We reviewed previous museum, mobile, and social interaction research to understa
 - how social interaction can be supported without requiring direct conversation;
 - how mobile interaction can remain lightweight and non-disruptive.
 
-The literature helped us identify possible design gaps and opportunities.
+The literature helped us identify areas for further investigation and possible design opportunities.
 
 ## In-situ Participatory Probe
 
@@ -31,7 +31,7 @@ This helped us identify broad patterns in real gallery experiences.
 
 ## Interviews
 
-Interviews were then used to explore the reasons behind these patterns in more depth.
+Interviews were then used to explore why these patterns occur and to uncover additional meanings and tensions that were not limited to the probe results.
 
 The interviews focused on topics such as:
 
@@ -43,15 +43,18 @@ The interviews focused on topics such as:
 
 ## How the Methods Worked Together
 
-**Literature Research**  
+**Literature Research**
 → What has already been explored, and where are the opportunities?
 
-**Participatory Probe**  
+**In-situ Participatory Probe**
 → What patterns appear in real gallery experiences?
 
-**Interviews**  
-→ Why do these patterns occur?
+**Interviews**
+→ Why do these patterns occur, and what additional meanings or tensions emerge?
 
-**Synthesis**  
+**Synthesis**
 → What recurring needs, tensions, and design opportunities emerge?
+
+**Design Translation**
+→ How should these findings shape concept development?
 
