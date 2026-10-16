@@ -2,7 +2,7 @@
 
 Our research used three connected methods: **literature research, an in-situ participatory probe, and interviews**.
 
-These methods were used together to move from a broad understanding of the existing research space, to patterns in real gallery experiences, and finally to the reasons behind those patterns.
+These methods were used together to move from a broad understanding of the existing research space, to situated patterns in real gallery experiences, and finally to the meanings, tensions, and reasons behind those patterns.
 
 ## Literature Research
 
