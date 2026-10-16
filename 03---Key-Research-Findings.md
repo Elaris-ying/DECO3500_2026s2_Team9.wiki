@@ -1,4 +1,4 @@
-# Key Research Findings
+# 03 - Key Research Findings
 
 By synthesising the literature research, participatory probe, and interviews, we identified several recurring needs and tensions that shaped the direction of Gallery Echoes.
 

@@ -1,4 +1,4 @@
-# Research Approach
+# 02 - Research Approach
 
 Our research used three connected methods: **literature research, an in-situ participatory probe, and interviews**.
 

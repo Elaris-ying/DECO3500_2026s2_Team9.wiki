@@ -199,7 +199,8 @@ Applying the Ethical Disclaimer method makes that intention more concrete: it id
 
 ## References and Project Evidence
 
-- [Repository frontend source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype/src/App.jsx) and [wristband preview source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype/src/Wristband.jsx).
-- [Prototype scope and usage instructions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype/README.md).
-- [Wearable testing records](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Interview%20for%20Wearable%20User%20Testing).
-- [Prototype evaluation](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/7-%E2%80%90-Prototype-Evaluation) and [design changes](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/9-%E2%80%90-Design-Changes).
+- [Repository frontend source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype_functional/src/App.jsx) and [wristband preview source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype_functional/src/Wristband.jsx).
+- [Prototype scope and usage instructions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype_functional/README.md).
+- [Wearable testing records](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Evaluation/Interview%20for%20Wearable%20User%20Testing).
+- [Prototype evaluation](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/07---Prototype-Evaluation) and [design changes](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/09---Design-Changes).
+
