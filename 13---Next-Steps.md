@@ -91,6 +91,8 @@ These directions are separate from the immediate requirement to demonstrate the 
 
 Use [GitHub Projects](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/projects) to track remaining tasks, confirmed owners, status and supporting evidence.
 
+As checked on 26 October 2026, no project is linked to the repository. The latest dated entry in [[Internal Stand-up Records]] is 15 October 2026. Link the actual task board if one is maintained elsewhere, and add later decisions or outcomes only where original records are available. Earlier action items record plans, not automatic evidence of completion.
+
 Update [[Internal Stand-up Records]] with actual decisions and outcomes. Move tasks to completed only when their completion criteria are met, and link the resulting artefact or verification record.
 
 Related pages:
