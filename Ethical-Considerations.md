@@ -36,9 +36,11 @@ The following application structures this assessment; it does not claim that a f
 
 ### 1.3 Current Prototype Scope
 
-The repository frontend simulates wristband interaction, NFC scanning, team pairing and map locations. Abstract visuals use prepared image assets. Sketch uploads and likes are held in the current page session; the application code does not implement shared server storage for those contributions.
+The current mobile prototype includes a first-use guide, optional colour responses, skip actions, Quiet mode and a Vibration preview control. NFC scanning, team pairing and map locations remain simulated, and abstract visuals and other visitors' responses use prepared examples. Vibration is an on-screen preview, not physical haptic feedback. Firmware is available for Nano ESP32 RGB light control; this is distinct from a finished wearable with an integrated light strip or validated enclosure.
 
-These limits reduce some exposure within the frontend demo, but they do not establish that a deployed service is anonymous or secure. Research files, browser downloads, hosting logs and any separate physical prototype require their own review. Implementation statements below refer to the repository code, not an independently verified hardware installation or deployment.
+Submitted artwork colours, guide completion, feedback preferences and colour-studio settings can persist in the current browser through local storage. Sketch uploads and likes remain in page memory and reset on reload. Neither form of storage publishes contributions to other visitors. Online and device-hosted pages have separate browser origins and do not automatically synchronise their saved data.
+
+These boundaries reduce some exposure within the demo, but local-only data is not a guarantee of privacy: saved responses may remain accessible to someone using the same browser. Research files, downloads, hosting logs and the physical demonstration require their own review. Implementation statements below describe available code, not independent verification of the final device, deployment or ethical effectiveness.
 
 ## 2. Privacy and Anonymity
 
@@ -52,7 +54,7 @@ Design considerations:
 - Treat public sharing and private saving as separate choices.
 - Provide a way to withdraw or remove a contribution if shared storage is introduced.
 
-The current sketch interface supports an image preview and an Anonymous option. However, it defaults to “My profile”; this label does not represent a real authenticated account. Neither the option nor local-only storage should be described as complete privacy protection.
+The current sketch interface supports an image preview and an Anonymous option. However, it defaults to “My profile”; this label does not represent a real authenticated account. Sketches and likes are temporary page state, while submitted artwork colours and some preferences persist locally. Visitors should understand this distinction, especially on a shared device. Neither the Anonymous label nor local-only storage should be described as complete privacy protection.
 
 **Design principle:** Visitors should understand what they are sharing and who may see it.
 
@@ -68,7 +70,7 @@ Design considerations:
 - Require a deliberate choice before content becomes public.
 - Allow visitors to explore privately without being expected to respond to every artwork.
 
-Personal/Together selection and browsing without uploading a sketch are represented in the frontend. A complete audience explanation, consent flow and removal mechanism for real shared contributions remain to be developed and tested.
+The frontend includes Personal/Together selection, a skippable first-use guide, Skip for now actions, optional Look Again prompts and access to illustrative responses without submitting an Echo. These provide ways to participate at different levels, but their clarity still needs unassisted-use testing. Together mode is a simulation, and local saving is not public sharing. Audience information, consent and removal mechanisms would need further development and testing before real shared contributions are enabled.
 
 **Design principle:** Social participation should be an invitation, not a requirement.
 
@@ -101,7 +103,7 @@ Design considerations:
 - Consider alternatives to palm gestures or wearing a wristband.
 - Allow reduced motion and avoid requiring digital participation to enjoy the artworks.
 
-The frontend includes text labels alongside feeling colours, keyboard-oriented controls and reduced-motion styling. These are implementation measures, not evidence that the experience is accessible to everyone. Evaluation with different access needs and review of contrast, target sizes and alternative interaction methods remain necessary.
+The frontend includes text labels alongside feeling colours, keyboard-oriented controls, reduced-motion styling and Quiet mode. The vibration-preview control affects the screen demonstration; it does not establish an accessible physical feedback alternative. These measures are not evidence that the experience is accessible to everyone. Evaluation with different access needs and review of contrast, target sizes, device connection and alternative interaction methods remain necessary.
 
 **Design principle:** Technology should support different visitors rather than assuming everyone interacts in the same way.
 
@@ -117,7 +119,7 @@ Design considerations:
 - Preserve room for different responses and for non-participation.
 - Consider how content selection and placement affect visibility.
 
-The current sketch gallery includes like counts, so social pressure has not been eliminated. The team should evaluate whether those counts support lightweight acknowledgement or create comparison, and consider hiding them if they undermine the intended experience.
+The interface allows visitors to form a personal response before viewing illustrative perspectives, while also offering browsing without submission. This preserves a choice about timing, but its effect on interpretation has not been established. The sketch gallery still includes like counts, even though likes are session-local. The team should evaluate whether those counts support lightweight acknowledgement or create comparison, and consider hiding them if they undermine the intended experience.
 
 A future shared service would also need a proportionate way to flag or remove harmful content. The frontend does not currently implement a moderation or reporting workflow.
 
@@ -135,7 +137,7 @@ Design considerations:
 - Do not encourage touching artworks or crossing exhibition boundaries.
 - Consider crowding, comfort and the need to keep attention on the surrounding space.
 
-The wearable interview records include requests for softer light and control over vibration. These findings support further refinement, but do not show that suitable controls have already been implemented. Physical-device behavior and compatibility with a gallery setting still require demonstration and evaluation.
+The wearable analysis identifies requests for softer light, control over interruptions and more comfortable forms or viewing angles. Current code includes brightness and light-power controls, Quiet mode and a Vibration preview switch; firmware provides RGB light and off commands for the Nano ESP32. Available controls do not establish that light diffusion, fit or gallery suitability have been validated. Vibration remains a screen simulation. The public online page also requires a deliberate handoff to the device-control page; opening that page does not confirm a successful connection or light change. The final setup needs observation of unassisted operation, comfort, attention and effects on nearby non-users.
 
 **Design principle:** Digital features should enhance the gallery experience without creating new distractions or safety risks.
 
@@ -155,6 +157,8 @@ Research considerations:
 
 Some records document agreement to recording. That alone does not establish permission to publish a transcript or image on GitHub. Consent scope, anonymisation and any identifiable details must be checked before making research materials public; this page does not certify that the check has already been completed.
 
+The [wearable interview analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20Wearable%20User%20Testing/Gallery_Echoes_Wearable_User_Testing_Interview_Analysis.md) now provides a document-based synthesis of records 01–07. Its source identifiers do not independently verify participant identities or sample size. Material excluded pending provenance verification must remain separate from empirical findings. A new analysis of existing records is not a new user test or evidence that later changes have resolved the reported concerns.
+
 **Design principle:** Participants should understand how their contributions will be collected, used and presented.
 
 ## 9. Ethical Risks, Responses and Current Status
@@ -163,13 +167,13 @@ The table applies the framework to concrete situations. “Present in frontend�
 
 | Potential unethical situation and affected stakeholders | Response and proposed responsibility | Current status | Verification and residual risk |
 |---|---|---|---|
-| A visitor unintentionally exposes personal details through a sketch or image. | Team: provide preview, clear audience information, an explicit sharing choice and removal options. | Preview and Anonymous selection are present in frontend; complete public-sharing and removal controls are not implemented. | Ask users to explain who can see their contribution. Identifiable image content remains a risk even without a name. |
-| A visitor feels obliged to share, match a group or respond to every artwork. | Team: preserve private browsing, optional contributions and clear ways to leave. | Personal/Together choice and browsing without sketch upload are represented; the effectiveness of these choices needs testing. | Observe whether visitors can decline participation unassisted. Social expectations may still create pressure. |
+| A visitor unintentionally exposes personal details through a sketch or image. | Team: provide preview, clear audience information, an explicit sharing choice and removal options. | Preview and Anonymous selection are present. Sketches are temporary page state; artwork Echo colours persist locally. Live public-sharing and removal controls are not implemented. | Ask users to explain who can see their contribution. Identifiable image content remains a risk even without a name. |
+| A visitor feels obliged to share, match a group or respond to every artwork. | Team: preserve private browsing, optional contributions and clear ways to leave. | A skippable guide, skip actions, optional Look Again and browsing examples without submission are present. Together mode is simulated; unassisted understanding and freedom from pressure need testing. | Observe whether visitors can decline participation unassisted. Social expectations may still create pressure. |
 | A colour or visual is mistaken for a true emotional assessment. | Team: explain the representation and distinguish prepared previews from generated output. | Prepared assets and preview wording are present; understanding has not been established. | Ask participants what an output means and how it relates to their input. Colour meanings may differ between visitors. |
-| Colour cues, gestures or device requirements exclude a visitor. | Team: use multiple cues, accessible controls and alternative participation methods. | Text labels, keyboard-oriented controls and reduced-motion support are present; broader accessibility is unverified. | Evaluate with varied access needs. A wearable or palm interaction may remain unsuitable for some visitors. |
-| Like counts discourage contributions or promote one interpretation. | Team: keep social content optional and assess whether counts should be hidden. | Likes are included; their social effects are unresolved. | Compare users' responses with and without counts. Optional content may still influence attention or confidence. |
-| Shared content is harmful, identifying or misrepresented as official interpretation. | Team: plan reporting/removal and distinguish visitor content; gallery staff: discuss responsibilities if deployed. | Reporting and moderation are not implemented; gallery responsibilities are not yet agreed. | Review realistic content scenarios before enabling real sharing. No moderation approach can guarantee that all harm is prevented. |
-| Light, vibration or screen attention disturbs other visitors. | Team: refine intensity and control; gallery staff: advise on suitability of the demonstration setting. | Frontend hardware behavior is simulated; physical controls and gallery suitability are unverified. | Evaluate comfort, attention and the ability to mute/stop. Consider non-users as well as participants. |
+| Colour cues, gestures or device requirements exclude a visitor. | Team: use multiple cues, accessible controls and alternative participation methods. | Text labels, keyboard-oriented controls, reduced-motion support and Quiet mode are present; physical feedback alternatives and broader accessibility are unverified. | Evaluate with varied access needs. A wearable or palm interaction may remain unsuitable for some visitors. |
+| Like counts discourage contributions or promote one interpretation. | Team: keep social content optional and assess whether counts should be hidden. | Illustrative perspectives and session-local like counts are included. Browsing without contribution is available; social influence and comparison remain unresolved. | Compare users' responses with and without counts. Optional content may still influence attention or confidence. |
+| Shared content is harmful, identifying or misrepresented as official interpretation. | Team: plan reporting/removal and distinguish visitor content; gallery staff: discuss responsibilities if deployed. | Visitor responses are prepared examples; live contribution sharing, reporting and moderation are not implemented. Gallery responsibilities for a deployed service are not yet agreed. | Review realistic content scenarios before enabling real sharing. No moderation approach can guarantee that all harm is prevented. |
+| Light, vibration or screen attention disturbs other visitors. | Team: refine intensity and control; gallery staff: advise on suitability of the demonstration setting. | Brightness/power controls, Quiet mode and a vibration-preview switch are in code, with Nano ESP32 RGB-control firmware available. Vibration remains simulated; final-device suitability and effects on others remain unverified. | Evaluate comfort, attention and the ability to mute/stop. Consider non-users as well as participants. |
 | Research evidence is published beyond the participant's permission. | Team: check consent scope, anonymise evidence and control access to identifiable originals. | Recording agreement appears in some notes; permission for public publication and the completeness of anonymisation require confirmation. | Review each intended public item. Copies and Git history may persist after publication. |
 
 ### 9.1 Responsibility and Limits
@@ -180,11 +184,13 @@ Identifying a shared responsibility is not a reason to ignore a risk. Where a ne
 
 ### 9.2 Review Through Evaluation
 
-Further evaluation should check whether visitors can:
+The wearable analysis retains contrasting preferences: some accounts value palm interaction or Look Again, while another prefers a phone and does not want to revisit an artwork. These differences support optional pathways rather than a mandatory sequence. Existing skip, preview and quiet controls address parts of these concerns, but they do not establish the outcome of a retest.
 
-- distinguish private actions from public contribution;
+Further evaluation of the identified final version should check whether visitors can:
+
+- distinguish local saving, prepared examples and any actual public contribution;
 - understand what a visual represents;
-- decline, skip or stop without assistance;
+- decline, skip, mute previews or stop light interaction without assistance;
 - use the interaction without relying only on colour;
 - return attention to the artwork and surrounding space;
 - identify which parts of the demonstration are simulated.
@@ -195,13 +201,14 @@ The ethical assessment should be updated when testing changes the design, when r
 
 Gallery Echoes aims to give visitors more opportunities to express, discover and connect without reducing their choice or taking attention away from the artworks.
 
-Applying the Ethical Disclaimer method makes that intention more concrete: it identifies who may be affected, what could go wrong, what the team can take responsibility for, and what remains unresolved. Optional interaction, clear representation and inclusive controls are useful starting points. Their effectiveness still needs to be evaluated, and future shared or physical systems will introduce responsibilities beyond those demonstrated by the current frontend.
+Applying the Ethical Disclaimer method makes that intention more concrete: it identifies who may be affected, what could go wrong, what the team can take responsibility for, and what remains unresolved. Optional interaction, clear representation and inclusive controls are useful starting points. The current interface controls and available RGB firmware provide partial responses to these concerns. Their effectiveness still needs evaluation on the final setup, and real shared contributions or additional physical features would introduce further responsibilities.
 
 ## References and Project Evidence
 
-- [Repository frontend source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype_functional/src/App.jsx) and [wristband preview source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype_functional/src/Wristband.jsx).
-- [Prototype scope and usage instructions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Prototype_functional/README.md).
+- [Repository frontend source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Protoytpe/src/App.jsx) and [wristband preview source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Protoytpe/src/Wristband.jsx).
+- [Prototype scope and usage instructions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Protoytpe/README.md).
 - [Wearable testing records](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Evaluation/Interview%20for%20Wearable%20User%20Testing).
 - [Prototype evaluation](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/08---Prototype-Evaluation) and [design changes](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/10---Design-Changes).
-
-
+- [Wearable interview analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20Wearable%20User%20Testing/Gallery_Echoes_Wearable_User_Testing_Interview_Analysis.md).
+- [RGB firmware and setup instructions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Protoytpe/firmware).
+- [Current functional and physical scope](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/11---Functional-and-Physical-Prototype-Progress) and [remaining limitations](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/wiki/12---Challenges-and-Limitations).
