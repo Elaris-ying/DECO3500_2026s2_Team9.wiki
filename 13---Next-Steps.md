@@ -11,6 +11,7 @@ The following items are already available and should no longer be listed as miss
 - A mobile frontend with 24 screen routes, onboarding, colour responses, optional social browsing and a colour studio.
 - Skip options, an expandable Look Again prompt, quiet mode and vibration-preview controls.
 - A public Netlify prototype and a poster PDF.
+- An updated design narrative connecting the existing research framework, requirements, evaluations and design changes, with direct evidence links and prototype illustrations.
 
 These items establish available materials and implementation. They do not establish that every feature has passed physical testing or user evaluation.
 
@@ -31,7 +32,7 @@ The proposed ownership below follows previously documented responsibilities. Con
 | Verify the physical interaction | Yifan Song and Chunyi Zhang | Record the final setup and check colour selection, brightness, light-off behaviour and the return-to-gallery workflow. Separate observed results from unresolved issues. |
 | Demonstrate the core multi-user experience | Team, with technical coordination by Mingjie Xi | Show how one visitor encounters another visitor’s contribution. Identify actual and simulated interactions, and document any remaining limitation in the core social experience. |
 | Confirm evaluation provenance and version mapping | Yuanhui Wang and Yifan Song, with the original interviewers | Check source records, participant identifiers and tested versions. Separate user evaluations from internal checks, and exclude simulated or unverified material from empirical findings. |
-| Synchronise the design narrative | Yuanhui Wang and Benxuan Wang | Update the process overview, evaluation findings, design changes, limitations and ethics pages so that findings, implementation and verification status agree. Include relevant theory and version images. |
+| Maintain consistency after final verification | Yuanhui Wang and Benxuan Wang | The current narrative now links theory, requirements, evaluations, design changes and implementation limits. Add the actual final-version checks and any verified test metadata when available, then update the affected overview, limitations and ethics sections. |
 | Improve repository portability | Mingjie Xi | Replace machine-specific links, clarify setup steps, organise version labels and remove unnecessary dependency or cache files while preserving files required to run the prototype. |
 | Finalise exhibition evidence and links | Benxuan Wang and Yuanhui Wang, with all members | Link the final poster and available promotional material from the main page and process overview. Record actual exhibition feedback where available and ensure the pitch matches the demonstrated scope. |
 | Complete the final export and submission | Team; submission owner to be confirmed | Export the Design Process Overview and Ethical Considerations pages together, check the PDF and confirm submission of the repository URL and required file. |
@@ -52,7 +53,7 @@ Record the date, device, software version, assistance required and observed outc
 
 ### Complete the documentation
 
-Update the process overview to explain what changed, why it changed and what was learned. Connect major claims to research, evaluation records and specific prototype versions.
+The process overview now explains the major changes, their evidence and the learning from the available records. Its framework, illustrations and evaluation links are in place. Complete the remaining factual inputs from original material: verified prototype versions and dates, the relationship between records and participants, and observed outcomes from the final demonstration.
 
 The final narrative should distinguish:
 
