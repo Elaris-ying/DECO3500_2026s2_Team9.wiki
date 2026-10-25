@@ -4,6 +4,16 @@ Gallery Echoes explores a lightweight digital and physical experience for expres
 
 This Wiki is a project narrative and evidence map. Detailed research and analysis remain in the [project repository](https://github.com/Elaris-ying/DECO3500_2026s2_Team9).
 
+## Start here
+
+- [Open the public mobile prototype](https://gallery-echoes-mobile.netlify.app/) — online browsing requires no account or device connection
+- [Usage and physical-device connection instructions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Protoytpe/MOBILE-SETUP.md)
+- [Conference poster](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/DECO3500-Poster.pdf)
+- [[02 - Design Process Overview]] — the full design story, framework, iterations and contributions
+- [[11 - Functional and Physical Prototype Progress]] — real, local and simulated behaviour
+- [[Ethical Considerations]] — risks, current measures and remaining verification
+- [Task tracking entry](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/projects)
+
 ## Project narrative
 
 1. [[01 - Project Overview]]
@@ -31,5 +41,8 @@ This Wiki is a project narrative and evidence map. Detailed research and analysi
 
 - [Research and analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/analysis)
 - [Early research](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Early%20Research)
-- [Frontend prototype](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Prototype_functional)
+- [Frontend prototype](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Protoytpe)
 
+## Final evidence to confirm
+
+The current prototype and poster are linked above. The remaining evidence checklist is recorded in [[13 - Next Steps]]: identify the exact tested and demonstrated versions, confirm physical and multi-user outcomes, complete any missing version/participant mapping from original records, and confirm the combined overview-and-ethics PDF and Blackboard submission. Existing source code or a published analysis should not be treated as proof that these checks are complete.
