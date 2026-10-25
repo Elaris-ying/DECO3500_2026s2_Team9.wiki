@@ -1,10 +1,10 @@
 # Week 9 Stand-up (Archive)
 
-This page provides an overview of Team 9's current project progress for **Gallery Echoes**.
+This page preserves the previously documented summary of Team 9's Week 9 milestone for **Gallery Echoes**. Links below lead to pages that continue to be updated; they are not frozen Week 9 snapshots.
 
 Gallery Echoes explores how social and mobile technology can support lightweight, low-pressure social connection in art galleries while preserving visitors' autonomy and attention to physical artworks.
 
-## Current Project Status
+## Recorded Week 9 Status
 
 By Week 9, our team has:
 
@@ -40,3 +40,6 @@ By Week 9, our team has:
 ### Team
 - [[Team Contributions]]
 
+## Historical evidence boundary
+
+The summary above records the milestone state, not a new retrospective assessment. Specific classroom feedback, outcomes and member attendance should be added only from actual records. For the current implementation and remaining work, use [[11 - Functional and Physical Prototype Progress]] and [[13 - Next Steps]].
