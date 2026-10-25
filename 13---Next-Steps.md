@@ -1,26 +1,102 @@
 # 13 - Next Steps
 
-The next iteration should connect the app and physical interaction more clearly, respond to evaluation feedback and make the technical scope easier to verify.
+The next stage is to consolidate the final prototype, verify its demonstration boundaries and complete the submission documentation. Existing implementation should be distinguished from work that remains untested or incomplete.
 
-## Complete the wearable evaluation analysis
+## Completed work and available implementation
 
-Code and group the seven wearable/physical interview records, document differences as well as recurring themes, and replace the empty analysis file with an evidence-based synthesis. Check consent and anonymisation before quoting or publishing records.
+The following items are already available and should no longer be listed as missing:
 
-## Refine the physical interaction
+- A document-based thematic analysis of wearable interview records 01–07, including contrasting feedback and design implications.
+- Firmware source and setup instructions for Nano ESP32 colour control.
+- A mobile frontend with 24 screen routes, onboarding, colour responses, optional social browsing and a colour studio.
+- Skip options, an expandable Look Again prompt, quiet mode and vibration-preview controls.
+- A public Netlify prototype and a poster PDF.
 
-Explore a smaller or alternative wearable form, softer light, optional vibration, a clear off control and an obvious skip action. Test the open-palm posture and whether visitors can return their attention to the artwork without instruction.
+These items establish available materials and implementation. They do not establish that every feature has passed physical testing or user evaluation.
 
-## Clarify shared colour responses
+Evidence:
 
-Explain how a chosen colour becomes an Echo and what the collective visual does and does not represent. Let visitors choose when to see other responses and preserve room to form a first impression.
+- [Wearable interview analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20Wearable%20User%20Testing/Gallery_Echoes_Wearable_User_Testing_Interview_Analysis.md)
+- [Prototype source and instructions](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/tree/main/Protoytpe)
+- [Public prototype](https://gallery-echoes-mobile.netlify.app/)
+- [Poster](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/DECO3500-Poster.pdf)
 
-## Verify functional boundaries
+## Priorities before final submission
 
-Document which frontend actions are simulated, which data persists, and what real multi-user sharing would require. Add and document physical source code if it is available for publication.
+The proposed ownership below follows previously documented responsibilities. Confirm assignments and maintain actual task status in GitHub Projects.
 
-## Improve repository portability
+| Task | Proposed owner | Completion criterion |
+|---|---|---|
+| Confirm the final prototype version | Mingjie Xi and Yifan Song | Identify the deployed frontend, matching source directory and firmware actually installed on the demonstration device. Link these consistently from the README and Wiki. |
+| Verify the physical interaction | Yifan Song and Chunyi Zhang | Record the final setup and check colour selection, brightness, light-off behaviour and the return-to-gallery workflow. Separate observed results from unresolved issues. |
+| Demonstrate the core multi-user experience | Team, with technical coordination by Mingjie Xi | Show how one visitor encounters another visitor’s contribution. Identify actual and simulated interactions, and document any remaining limitation in the core social experience. |
+| Confirm evaluation provenance and version mapping | Yuanhui Wang and Yifan Song, with the original interviewers | Check source records, participant identifiers and tested versions. Separate user evaluations from internal checks, and exclude simulated or unverified material from empirical findings. |
+| Synchronise the design narrative | Yuanhui Wang and Benxuan Wang | Update the process overview, evaluation findings, design changes, limitations and ethics pages so that findings, implementation and verification status agree. Include relevant theory and version images. |
+| Improve repository portability | Mingjie Xi | Replace machine-specific links, clarify setup steps, organise version labels and remove unnecessary dependency or cache files while preserving files required to run the prototype. |
+| Finalise exhibition evidence and links | Benxuan Wang and Yuanhui Wang, with all members | Link the final poster and available promotional material from the main page and process overview. Record actual exhibition feedback where available and ensure the pitch matches the demonstrated scope. |
+| Complete the final export and submission | Team; submission owner to be confirmed | Export the Design Process Overview and Ethical Considerations pages together, check the PDF and confirm submission of the repository URL and required file. |
 
-Remove committed dependency folders from version control, add an appropriate ignore file, replace local paths in the prototype README, identify or remove duplicate archives, and provide a concise project entry page at the repository root.
+### Verify the final demonstration
 
-Test the next iteration formatively before making claims about comfort, access, distraction or use in a gallery.
+Verification should focus on the version actually used, rather than every historical prototype.
 
+A short walkthrough should check whether someone outside the team can:
+
+1. Understand the colour-response concept without a team explanation.
+2. Submit or skip a response and continue exploring.
+3. Distinguish personal colour, illustrative visitor content and genuinely shared contributions.
+4. Follow the physical-device connection and return steps.
+5. Use the available light and feedback controls.
+
+Record the date, device, software version, assistance required and observed outcome. If a check or retest is not completed, retain it as a limitation rather than describing the feature as validated.
+
+### Complete the documentation
+
+Update the process overview to explain what changed, why it changed and what was learned. Connect major claims to research, evaluation records and specific prototype versions.
+
+The final narrative should distinguish:
+
+- Research findings from design interpretations.
+- Proposed changes from implemented changes.
+- Software implementation from physical verification.
+- User preferences from measured outcomes.
+- Simulated content from actual multi-user interaction.
+
+Update the root README after the main content is consistent. Preserve the team charter and add prominent links to the final prototype, usage instructions, Wiki, poster and submission materials.
+
+### Export and submit
+
+Combine the Design Process Overview and Ethical Considerations pages into the required PDF using the naming pattern:
+
+`TeamName_3DesignPrototype.pdf`
+
+Check that images, tables and references remain readable after export. Confirm that staff can access the repository and Wiki, and submit the required repository URL and PDF through Blackboard by the deadline stated in the assignment brief.
+
+## Future development beyond the current submission
+
+Further development should be guided by evidence rather than adding features solely to increase scope.
+
+Potential directions include:
+
+- Comparing wrist, palm, pendant or attached-tag forms for comfort and visibility.
+- Evaluating softer light and natural viewing angles during longer visits.
+- Exploring physical haptics only if they add value beyond visual feedback.
+- Testing accessibility and effects on nearby visitors who do not use the system.
+- Extending persistent sharing, contribution removal and moderation if the concept develops into a deployed service.
+
+These directions are separate from the immediate requirement to demonstrate the core social interaction meaningfully.
+
+## Task tracking
+
+Use [GitHub Projects](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/projects) to track remaining tasks, confirmed owners, status and supporting evidence.
+
+Update [[Internal Stand-up Records]] with actual decisions and outcomes. Move tasks to completed only when their completion criteria are met, and link the resulting artefact or verification record.
+
+Related pages:
+
+- [[02 - Design Process Overview]]
+- [[10 - Design Changes]]
+- [[11 - Functional and Physical Prototype Progress]]
+- [[12 - Challenges and Limitations]]
+- [[Ethical Considerations]]
+- [[Team Contributions]]
