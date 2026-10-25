@@ -37,3 +37,17 @@ Visitors should be able to preserve selected artworks, personal responses, or vi
 | Visitors value spatial support and autonomy | ER5 — Preserve visitor control |
 | Meaningful experiences can continue after the visit | ER6 — Support later reflection |
 
+## Implementation and evaluation trace
+
+The [research evidence supporting features](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Early%20Research/Feature_Requirements.md) connects response capture, shared traces, the map and collection to the original sources. The [cross-source synthesis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/analysis/Triangulation_Cross_Source_Synthesis.md) explains the wider tensions. App groups G1–G6 and wearable themes T1–T7 refer to the linked analyses below; they are separate evidence sets.
+
+| Requirement | Current design or implementation | Evaluation evidence and remaining limit |
+|---|---|---|
+| ER1: optional, low-pressure participation | Skip paths, optional Look Again and browsing examples without submission. | App G4–G5; wearable T4, T6 and T7. Available controls do not establish freedom from pressure in unassisted use. |
+| ER2: personal interpretation | Artwork-linked colour choices and individual confirmation; saved Echo colours remain local. | App G1–G3; wearable T1–T2. Check understanding of colour, confirmation and the meaning of an Echo. |
+| ER3: discover different perspectives | Illustrative visitor responses and optional sketches. | App G3–G4; wearable T5. Partially demonstrated through examples; actual cross-user contribution flow remains unresolved. |
+| ER4: lightweight, contextual mobile interaction | Preset colours, short guidance, quiet controls and an optional detailed colour studio. | App G5; wearable T2, T4 and T6. Attention benefits and actual task duration are not established by preference reports. |
+| ER5: control over exploration | Browsing and map screens with choices about sequence and participation. | App G6; wearable T7. Map/location and scan interactions are simulations, not tested indoor positioning or routing. |
+| ER6: later reflection | Collection and download flows plus locally retained artwork colours. | Original My Collection rationale and app G6. Prepared collection data and fixed visual downloads do not establish sustained post-visit reflection or cross-device access. |
+
+Evidence: [app grouping](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20App%20User%20Testing/Interview_Analysis/Interview_Grouping.md), [wearable analysis](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Evaluation/Interview%20for%20Wearable%20User%20Testing/Gallery_Echoes_Wearable_User_Testing_Interview_Analysis.md) and [current app source](https://github.com/Elaris-ying/DECO3500_2026s2_Team9/blob/main/Protoytpe/src/App.jsx). Requirements are experience goals, not completed test results. [[10 - Design Changes]] records responses and [[11 - Functional and Physical Prototype Progress]] defines operational boundaries.
